@@ -7,6 +7,11 @@ Waitlist landing page for the new MAI Body website.
 - `styles.css` shared styles
 - `images/` photography
 
-## Connecting the form
+## Connecting the form to Google Sheets
 
-Set `WAITLIST_ENDPOINT` near the top of the script in `index.html` to your form handler (MailerLite, Zapier, GHL webhook etc.). The form POSTs JSON `{ name, email, phone }` there, then sends the visitor to `thank-you.html`. Left empty, it skips straight to the thank-you page.
+1. Open the waitlist Google Sheet, go to Extensions > Apps Script.
+2. Replace everything in `Code.gs` with `google-sheets/Code.gs` from this repo and save.
+3. Deploy > New deployment > type Web app. Execute as: Me. Who has access: Anyone. Deploy and approve the permissions.
+4. Copy the Web app URL (ends in `/exec`) into `WAITLIST_ENDPOINT` in `index.html`.
+
+Each signup adds a row to a `Waitlist` tab (created automatically) with timestamp, name, email, phone and page URL. After editing the script later, use Deploy > Manage deployments > Edit > New version so the same URL picks up the change.

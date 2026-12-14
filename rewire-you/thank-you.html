@@ -32,7 +32,8 @@ img{max-width:100%}
 .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,25,22,.45),rgba(26,25,22,0) 60%)}
 .fg{position:absolute;z-index:1;top:0;right:0;height:100%;width:auto;max-width:none;
   -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%);mask-image:linear-gradient(90deg,transparent 0,#000 18%)}
-.top,.content,.top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.top,.content{position:relative;z-index:2}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px}
 .mark{display:inline-flex;align-items:center;gap:10px;color:var(--white);text-decoration:none}
 .badge{display:grid;place-items:center;width:38px;height:28px;border:2px solid currentColor;border-radius:50%;font:italic 700 13px/1 var(--sans);letter-spacing:-.04em}
 .wordmark{font:700 12px/1 var(--sans);letter-spacing:.18em}

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Rewire You | 28-Day Challenge Early Bird</title>
-<meta name="claude:search" content="Pre-registration page for the Rewire You 28-day challenge by MAI Body. Visitors join the early bird list with name, email and phone to get the early bird discount before public sales. Full-bleed beach photography with a cream form card, bold sans headline and italic serif, and a launch date timeline.">
+<meta name="claude:search" content="Pre-registration page for the Rewire You 28-day challenge by MAI Body. Visitors join the early bird list with name, email and phone to get the early bird discount before public sales. Full-bleed beach photography with a cream form card, bold sans headline and italic serif,.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
@@ -32,8 +32,7 @@ img{max-width:100%}
 .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,25,22,.45),rgba(26,25,22,0) 60%)}
 .fg{position:absolute;z-index:1;top:0;right:0;height:100%;width:auto;max-width:none;
   -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%);mask-image:linear-gradient(90deg,transparent 0,#000 18%)}
-.top,.content,.dates{position:relative;z-index:2}
-.top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.top,.content,.top{display:flex;align-items:center;justify-content:space-between;gap:16px}
 .mark{display:inline-flex;align-items:center;gap:10px;color:var(--white);text-decoration:none}
 .badge{display:grid;place-items:center;width:38px;height:28px;border:2px solid currentColor;border-radius:50%;font:italic 700 13px/1 var(--sans);letter-spacing:-.04em}
 .wordmark{font:700 12px/1 var(--sans);letter-spacing:.18em}
@@ -63,11 +62,6 @@ input:focus{outline:none;border-bottom-color:var(--ink)}
 .submit:focus-visible,a:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
 .submit[disabled]{opacity:.6;cursor:wait}
 
-.dates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:640px;margin:0;padding:0;list-style:none;color:var(--white);border-top:1.5px solid rgba(255,255,255,.55)}
-.dates li{padding:12px 14px 0 0;display:grid;gap:4px}
-.dates b{font:700 15px/1.1 var(--sans);letter-spacing:-.01em}
-.dates span{font-size:12.5px;opacity:.85}
-.dates li.on b{color:var(--aqua)}
 
 .back{display:inline-flex;gap:10px;width:fit-content;color:var(--white);font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border-bottom:1.5px solid currentColor;padding-bottom:6px}
 .back:hover{color:var(--aqua)}
@@ -90,8 +84,7 @@ input:focus{outline:none;border-bottom-color:var(--ink)}
   #thank-you .bg img.m{object-position:38% 20%}
   h1{font-size:46px}
   .card{padding:20px 20px 18px;gap:14px}
-  .dates{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}
-}
+  }
 </style>
 
 <main id="join" class="stage" aria-labelledby="join-h">
@@ -105,7 +98,7 @@ input:focus{outline:none;border-bottom-color:var(--ink)}
 
   <div class="content">
     <h1 id="join-h">REWIRE YOU.<em>The 28-day challenge.</em></h1>
-    <p class="lede">Starts <b>11 January</b>. Join the list to get the early bird discount before public sales open.</p>
+    <p class="lede">Start the year rewiring your mind, your actions and your identity. Begins <b>11 January</b>. Join the list for the early bird discount.</p>
 
     <form id="waitlist" class="card" novalidate>
       <div class="field" id="f-name"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required><p class="msg" aria-live="polite"></p></div>
@@ -115,13 +108,6 @@ input:focus{outline:none;border-bottom-color:var(--ink)}
       <button class="submit" type="submit" id="submit"><span>Join the early bird list</span><span class="arrow" aria-hidden="true">&rarr;</span></button>
     </form>
   </div>
-
-  <ol class="dates" aria-label="Key dates">
-    <li><b>26 Dec</b><span>Early bird sales open</span></li>
-    <li><b>3 Jan</b><span>Early bird closes</span></li>
-    <li><b>4 Jan</b><span>Public sales open</span></li>
-    <li class="on"><b>11 Jan</b><span>Challenge starts</span></li>
-  </ol>
 </main>
 
 <script>

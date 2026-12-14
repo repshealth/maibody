@@ -35,6 +35,9 @@
    Left empty, the form validates and goes straight to the thank-you page. */
 const WAITLIST_ENDPOINT = "https://script.google.com/macros/s/AKfycbxI08nWWvxkrAc3hoIjy1LTNkBdPGJuncwgjIm6ZQF2icVtz0UF_oftlh7p52sx12L90w/exec";
 
+/* REPS CRM: leads land in the MAI Body sub account */
+const CRM_ENDPOINT = "https://repshealthgrowth.com/api/forms";
+
 
 const form = document.getElementById("waitlist");
 const rules = {
@@ -60,11 +63,14 @@ form.addEventListener("submit", async e => {
   const data = { name: form.name.value.trim(), email: form.email.value.trim(), phone: form.phone.value.trim() };
   const btn = document.getElementById("submit");
   btn.disabled = true; btn.firstElementChild.textContent = "Joining...";
-  if (WAITLIST_ENDPOINT) {
-    // Sent as a plain form post so Google Apps Script accepts it without a CORS preflight
-    const body = new URLSearchParams({ ...data, page: location.href });
-    try { await fetch(WAITLIST_ENDPOINT, { method:"POST", mode:"no-cors", body }); } catch (err) {}
-  }
+  // Send to the Google Sheet and the REPS CRM together, waiting at most 4 seconds before the thank-you page
+  const utm = new URLSearchParams(location.search).get("utm_campaign") || "";
+  const sends = [
+    fetch(CRM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ client: "mai-body", source: "news", form: "MAI Body waitlist", page: location.pathname, utm_campaign: utm, ...data }) })
+  ];
+  if (WAITLIST_ENDPOINT) sends.push(fetch(WAITLIST_ENDPOINT, { method: "POST", mode: "no-cors", body: new URLSearchParams({ ...data, page: location.href }) }));
+  await Promise.race([Promise.allSettled(sends), new Promise(r => setTimeout(r, 4000))]);
   location.href = "thank-you.html?name=" + encodeURIComponent(data.name.split(" ")[0]);
 });
 </script>

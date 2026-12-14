@@ -8,6 +8,13 @@ Waitlist landing page for the new MAI Body website.
 - `images/` photography
 - `rewire-you/` Rewire You 28-day challenge early bird pre-registration page and its thank-you page (signups go to the same Google Sheet, tagged "Rewire You early bird" in the Page column)
 
+## Where signups go
+
+Both forms send each signup to two places:
+
+- **REPS CRM** (`https://repshealthgrowth.com/api/forms`, client `mai-body`): the waitlist arrives as a lead from "MAI Body waitlist" and the Rewire You page as a pre-registration from "Rewire You early bird".
+- **Google Sheet**, through the Apps Script below.
+
 ## Connecting the form to Google Sheets
 
 1. Open the waitlist Google Sheet, go to Extensions > Apps Script.

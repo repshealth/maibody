@@ -6,6 +6,7 @@ Waitlist landing page for the new MAI Body website.
 - `thank-you.html` shown after a successful signup
 - `styles.css` shared styles
 - `images/` photography
+- `rewire-you/` Rewire You 28-day challenge early bird pre-registration page and its thank-you page (signups go to the same Google Sheet, tagged "Rewire You early bird" in the Page column)
 
 ## Connecting the form to Google Sheets
 

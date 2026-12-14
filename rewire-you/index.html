@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rewire You | 28-Day Challenge Early Bird</title>
+<meta name="claude:search" content="Pre-registration page for the Rewire You 28-day challenge by MAI Body. Visitors join the early bird list with name, email and phone to get the early bird price before public sales. Full-bleed beach photography with a cream form card, bold sans headline and italic serif, and a launch date timeline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+/* MAI Body brand, single committed look: photo stage, cream form card, ink, aqua accent */
+:root{--cream:#F3EEE6;--ink:#1A1916;--soft:#5B574F;--line:#CFC6B6;--aqua:#00EBC7;--err:#B3261E;--white:#fff;
+  --sans:"Inter Tight","Helvetica Neue",Arial,sans-serif;--serif:"Instrument Serif","Times New Roman",Georgia,serif;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0;background:var(--ink);color:var(--ink)}
+body{font:15px/1.5 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.stage{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;display:flex;flex-direction:column;
+  padding-block:calc(env(safe-area-inset-top,0px) + 24px) calc(env(safe-area-inset-bottom,0px) + 28px);
+  padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.bg{position:absolute;inset:0;z-index:0}
+.bg img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
+.bg img.m{display:none}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,25,22,.45),rgba(26,25,22,0) 60%)}
+.fg{position:absolute;z-index:1;top:0;right:0;height:100%;width:auto;max-width:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%);mask-image:linear-gradient(90deg,transparent 0,#000 18%)}
+.top,.content,.dates{position:relative;z-index:2}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.mark{display:inline-flex;align-items:center;gap:10px;color:var(--white);text-decoration:none}
+.badge{display:grid;place-items:center;width:38px;height:28px;border:2px solid currentColor;border-radius:50%;font:italic 700 13px/1 var(--sans);letter-spacing:-.04em}
+.wordmark{font:700 12px/1 var(--sans);letter-spacing:.18em}
+.pill{font:600 10px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;background:var(--aqua);color:var(--ink);padding:9px 12px}
+
+.content{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;max-width:470px;padding-block:20px}
+h1{margin:0;color:var(--white);font:700 clamp(40px,4.4vw,64px)/.9 var(--sans);letter-spacing:-.045em;text-shadow:0 2px 30px rgba(0,0,0,.18)}
+h1 em{display:block;font:italic 400 .8em/1 var(--serif);letter-spacing:-.01em;margin-top:.12em}
+.lede{margin:0;color:var(--white);font-size:16px;max-width:38ch;opacity:.92}
+.lede b{font-weight:600}
+
+.card{background:var(--cream);padding:20px 24px 18px;display:grid;gap:13px;box-shadow:0 24px 60px -20px rgba(0,0,0,.35)}
+.price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1.5px solid var(--ink)}
+.price strong{font:700 40px/1 var(--sans);letter-spacing:-.04em}
+.price s{font:500 18px/1 var(--sans);color:var(--soft)}
+.price span{margin-left:auto;font:600 10px/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--soft);text-align:right}
+.field{display:grid;gap:6px}
+label{font:600 10px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+input{width:100%;font:500 16px/1.3 var(--sans);color:var(--ink);background:transparent;border:0;border-bottom:1.5px solid var(--line);padding:6px 0 9px;border-radius:0}
+input::placeholder{color:#A39C8F}
+input:focus{outline:none;border-bottom-color:var(--ink)}
+.field.bad input{border-bottom-color:var(--err)}
+.msg{margin:0;font-size:12px;color:var(--err)}
+.msg:empty{display:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.submit{margin-top:4px;display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:50px;background:var(--ink);color:var(--cream);border:0;cursor:pointer;padding:16px 20px;
+  font:600 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;transition:background .2s,color .2s}
+.submit .arrow{font-size:16px;letter-spacing:0;transition:transform .25s}
+.submit:hover{background:var(--aqua);color:var(--ink)}
+.submit:hover .arrow{transform:translateX(4px)}
+.submit:focus-visible,a:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+.submit[disabled]{opacity:.6;cursor:wait}
+
+.dates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:640px;margin:0;padding:0;list-style:none;color:var(--white);border-top:1.5px solid rgba(255,255,255,.55)}
+.dates li{padding:12px 14px 0 0;display:grid;gap:4px}
+.dates b{font:700 15px/1.1 var(--sans);letter-spacing:-.01em}
+.dates span{font-size:12.5px;opacity:.85}
+.dates li.on b{color:var(--aqua)}
+
+.back{display:inline-flex;gap:10px;width:fit-content;color:var(--white);font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border-bottom:1.5px solid currentColor;padding-bottom:6px}
+.back:hover{color:var(--aqua)}
+
+@media (prefers-reduced-motion:no-preference){
+  .content>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .content>*:nth-child(2){animation-delay:.06s}.content>*:nth-child(3){animation-delay:.12s}
+  @keyframes rise{from{transform:translateY(14px)}to{transform:none}}
+}
+@media (min-width:900px){.stage{padding-left:max(56px,env(safe-area-inset-left,0px));padding-right:56px;padding-block:32px 36px}}
+@media (max-width:899px){
+  .fg{display:none}
+  .bg{background:var(--ink)}
+  .bg img.fill{display:none}
+  .bg img.m{display:block;height:100vh;height:100svh}
+  .bg::after{background:linear-gradient(180deg,rgba(26,25,22,.25) 0,rgba(26,25,22,0) 18%,rgba(26,25,22,0) 40%,rgba(26,25,22,.8) 75vh,var(--ink) 100svh)}
+  .content{justify-content:flex-end;max-width:520px;padding-block:44svh 28px;gap:18px}
+  #thank-you .content{padding-block:58svh 8px}
+  #join .bg img.m{object-position:70% 25%}
+  #thank-you .bg img.m{object-position:38% 20%}
+  h1{font-size:46px}
+  .card{padding:20px 20px 18px;gap:14px}
+  .dates{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}
+}
+</style>
+
+<main id="join" class="stage" aria-labelledby="join-h">
+  <div class="bg" aria-hidden="true"><img class="fill" src="images/hero-bg.jpg" alt=""><img class="m" src="images/hero.jpg" alt=""></div>
+  <img class="fg" src="images/hero.jpg" alt="Woman on a palm-lined beach, arms raised">
+
+  <header class="top">
+    <a class="mark" href="/"><span class="badge">MB</span><span class="wordmark">MAI BODY</span></a>
+    <span class="pill">Early bird list</span>
+  </header>
+
+  <div class="content">
+    <h1 id="join-h">REWIRE YOU.<em>The 28-day challenge.</em></h1>
+    <p class="lede">Starts <b>11 January</b>. Get on the early bird list and lock in the lowest price before public sales open.</p>
+
+    <form id="waitlist" class="card" novalidate>
+      <div class="price"><strong>$47</strong><s>$97</s><span>Early bird<br>price</span></div>
+      <div class="field" id="f-name"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required><p class="msg" aria-live="polite"></p></div>
+      <div class="field" id="f-email"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required><p class="msg" aria-live="polite"></p></div>
+      <div class="field" id="f-phone"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+44 7700 900000" required><p class="msg" aria-live="polite"></p></div>
+      <div class="hp" aria-hidden="true"><label for="company">Company</label><input id="company" name="company" tabindex="-1" autocomplete="off"></div>
+      <button class="submit" type="submit" id="submit"><span>Join the early bird list</span><span class="arrow" aria-hidden="true">&rarr;</span></button>
+    </form>
+  </div>
+
+  <ol class="dates" aria-label="Key dates">
+    <li><b>26 Dec</b><span>Early bird sales open</span></li>
+    <li><b>3 Jan</b><span>Early bird closes</span></li>
+    <li><b>4 Jan</b><span>Public price $97</span></li>
+    <li class="on"><b>11 Jan</b><span>Challenge starts</span></li>
+  </ol>
+</main>
+
+<script>
+{
+  /* Google Sheets endpoint (same Apps Script as the MAI Body waitlist). Rows from this page are tagged by the Page column. */
+  const WAITLIST_ENDPOINT = "https://script.google.com/macros/s/AKfycbxI08nWWvxkrAc3hoIjy1LTNkBdPGJuncwgjIm6ZQF2icVtz0UF_oftlh7p52sx12L90w/exec";
+
+  const form = document.getElementById("waitlist");
+  const rules = {
+    name: v => v.trim().length >= 2 || "Please enter your name.",
+    email: v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) || "Enter an email like name@example.com.",
+    phone: v => v.replace(/[^\d]/g, "").length >= 7 || "Enter a phone number we can reach you on."
+  };
+  const check = id => {
+    const input = document.getElementById(id), wrap = document.getElementById("f-" + id);
+    const r = rules[id](input.value);
+    wrap.classList.toggle("bad", r !== true);
+    wrap.querySelector(".msg").textContent = r === true ? "" : r;
+    input.setAttribute("aria-invalid", r === true ? "false" : "true");
+    return r === true;
+  };
+  for (const id in rules) document.getElementById(id).addEventListener("blur", () => { if (document.getElementById(id).value) check(id); });
+
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    const ok = Object.keys(rules).map(check).every(Boolean);
+    if (!ok) { form.querySelector(".bad input").focus(); return; }
+    if (document.getElementById("company").value) return;
+    const data = { name: form.name.value.trim(), email: form.email.value.trim(), phone: form.phone.value.trim() };
+    const btn = document.getElementById("submit");
+    btn.disabled = true; btn.firstElementChild.textContent = "Joining...";
+    if (WAITLIST_ENDPOINT) {
+      const body = new URLSearchParams({ ...data, page: "Rewire You early bird | " + location.href });
+      try { await fetch(WAITLIST_ENDPOINT, { method: "POST", mode: "no-cors", body }); } catch (err) {}
+    }
+    location.href = "thank-you.html?name=" + encodeURIComponent(data.name.split(" ")[0]);
+  });
+}
+</script>
+</body>
+</html>

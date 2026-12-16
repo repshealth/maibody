@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rewire You | MAI Body</title>
+<meta name="claude:search" content="Sales page for Rewire You, the MAI Body 28-day challenge starting 11 January, styled in the MAI Body app's colours. A full-bleed photo hero, an app feature switcher where clicking each feature changes the screen on the phone, and an early bird checkout card. Light grey, white and teal with navy and pink accents.">
+<meta name="description" content="Rewire You: the MAI Body 28-day challenge. Training, nutrition, recipes and community in the MAI Body app. Begins Monday 11 January.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+/* MAI Body app branding: soft grey ground, white cards, app teal, navy and pink from Mai Spaces, macro pastels */
+:root{--bg:#F5F6F7;--card:#fff;--ink:#16181D;--muted:#6B7079;--line:#E6E8EB;--teal:#4C93A9;--teal-d:#3A7C91;--teal-l:#E3EFF3;--navy:#243C62;--pink:#B55A7E;--sky:#D1DEE4;--lav:#DDD9EA;--rose:#F7C4E3;
+  --font:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--font);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{margin:0;text-wrap:balance;letter-spacing:-.035em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border:0;border-radius:16px;cursor:pointer;text-decoration:none;font:600 16px/1 var(--font);transition:background .2s,transform .2s,box-shadow .2s}
+.btn:active{transform:scale(.98)}
+.btn-teal{background:var(--teal);color:#fff;box-shadow:0 10px 24px -10px rgba(76,147,169,.8)}
+.btn-teal:hover{background:var(--teal-d)}
+.btn-soft{background:var(--teal-l);color:var(--teal-d)}
+.btn-soft:hover{background:#d4e7ee}
+a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:600 13px/1 var(--font);color:var(--teal-d);background:var(--teal-l);padding:8px 12px;border-radius:99px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--teal)}
+
+/* Realistic iPhone: titanium rim, black bezel, side buttons, glass sheen. Size with --w. */
+.iphone{--w:300px;position:relative;width:var(--w);font-size:calc(var(--w) / 300);aspect-ratio:300/634;flex:none}
+.iphone .rim{position:absolute;inset:0;border-radius:52em;padding:2.4em;
+  background:linear-gradient(135deg,#e9e7e3 0%,#9d9a95 14%,#5d5b58 30%,#c7c4be 48%,#6c6a66 66%,#b9b6b0 84%,#ecebe7 100%);
+  box-shadow:0 0 0 .6em #1d1d1f inset,0 60em 80em -40em rgba(22,24,29,.45),0 20em 40em -14em rgba(22,24,29,.35)}
+.iphone .bezel{position:relative;width:100%;height:100%;border-radius:49.6em;background:#050505;padding:9.5em;box-shadow:0 0 0 1em #1b1b1d inset}
+.iphone .screen{position:relative;width:100%;height:100%;border-radius:40em;overflow:hidden;background:#f7f7f7;isolation:isolate}
+.iphone .screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:opacity .45s ease,transform .6s ease}
+.iphone .screen img.off{opacity:0;transform:scale(1.02)}
+.iphone .screen::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,0) 32%,rgba(255,255,255,0) 70%,rgba(255,255,255,.05) 100%)}
+.iphone .btns span{position:absolute;width:3.2em;border-radius:2em;background:linear-gradient(90deg,#4d4b48,#b3b0aa 45%,#6a6864)}
+.iphone .btns .a{left:-2.2em;top:17%;height:5%}
+.iphone .btns .v1{left:-2.2em;top:25%;height:9%}
+.iphone .btns .v2{left:-2.2em;top:36%;height:9%}
+.iphone .btns .p{right:-2.2em;top:28%;height:14%;background:linear-gradient(270deg,#4d4b48,#b3b0aa 45%,#6a6864)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>/* REPS site tracking */(function(){try{var k="reps_v",v;try{v=localStorage.getItem(k);if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem(k,v)}}catch(e){v=Math.random().toString(36).slice(2)}var q=new URLSearchParams(location.search),b=JSON.stringify({c:"mai-body",v:v,u:location.href,t:document.title.slice(0,120),r:document.referrer,s:q.get("utm_source")||"",w:innerWidth});navigator.sendBeacon?navigator.sendBeacon("https://repshealthgrowth.com/api/fv",b):fetch("https://repshealthgrowth.com/api/fv",{method:"POST",body:b,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
+</head>
+<body>
+
+<style>
+.topbar{background:var(--navy);color:#fff;text-align:center;padding-block:calc(env(safe-area-inset-top,0px) + 10px) 10px;font:600 13.5px/1.3 var(--font);padding-left:16px;padding-right:16px}
+.topbar b{color:var(--rose)}
+nav{position:sticky;top:0;z-index:20;background:rgba(245,246,247,.85);backdrop-filter:saturate(1.4) blur(16px);-webkit-backdrop-filter:saturate(1.4) blur(16px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.mark{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.badge{display:grid;place-items:center;width:38px;height:28px;border:2px solid currentColor;border-radius:50%;font:italic 800 13px/1 var(--font);letter-spacing:-.04em}
+.wordmark{font:800 13px/1 var(--font);letter-spacing:.16em}
+nav .btn{min-height:42px;padding:0 18px;font-size:14px;border-radius:12px}
+</style>
+
+<div class="topbar">Rewire You begins <b>Monday 11 January</b> · Early bird price until 3 January</div>
+<nav>
+  <div class="wrap">
+    <a class="mark" href="/"><span class="badge">MB</span><span class="wordmark">MAI BODY</span></a>
+    <a class="btn btn-teal" href="#join">Join now</a>
+  </div>
+</nav>
+
+<style>
+.hero{position:relative;overflow:hidden;min-height:min(860px,calc(100svh - 104px));display:flex;align-items:center;background:#8f9c9e;color:#fff}
+.hbg{position:absolute;inset:0;z-index:0}
+.hbg .fill{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hbg .main{position:absolute;top:0;right:0;height:100%;width:auto;max-width:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%);mask-image:linear-gradient(90deg,transparent,#000 22%)}
+.hbg .mob{display:none}
+.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,24,29,.62) 0%,rgba(22,24,29,.35) 38%,rgba(22,24,29,0) 62%)}
+.hero .wrap{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:64px 72px}
+.hero h1{font:800 clamp(52px,7.2vw,96px)/.92 var(--font);letter-spacing:-.05em;margin:0;text-shadow:0 2px 30px rgba(0,0,0,.15)}
+.hero h1 span{display:block;color:#BFE3EE}
+.hero .lede{font-size:clamp(17px,1.5vw,19px);color:rgba(255,255,255,.88);max-width:40ch;margin:24px 0 0}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero .ctas .btn{min-width:200px}
+.hero .btn-soft{background:rgba(255,255,255,.92);color:var(--teal-d)}
+.hero .note{margin:22px 0 0;font-size:15px;color:rgba(255,255,255,.8)}
+.chips{position:relative;align-self:stretch}
+.chip{position:absolute;z-index:3;display:flex;align-items:center;gap:12px;background:#fff;color:var(--ink);border-radius:18px;padding:12px 16px 12px 12px;box-shadow:0 20px 40px -20px rgba(22,24,29,.45);font:700 14px/1.2 var(--font);animation:float 6s ease-in-out infinite}
+.chip small{display:block;font-weight:500;font-size:12.5px;color:var(--muted);margin-top:2px}
+.chip .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--teal);color:#fff;font:800 14px/1 var(--font)}
+.chip.c1{left:10%;top:20%}
+.chip.c2{right:0;bottom:12%;animation-delay:-3s}
+.chip.c2 .ic{background:var(--pink)}
+@keyframes float{50%{transform:translateY(-8px)}}
+@media (max-width:900px){
+  .hero{min-height:0;display:block;background:var(--ink)}
+  .hbg .fill,.hbg .main{display:none}
+  .hbg .mob{display:block;position:absolute;inset:0 0 auto;width:100%;height:78svh;object-fit:cover;object-position:50% 15%}
+  .hbg::after{background:linear-gradient(180deg,rgba(22,24,29,.15) 0,rgba(22,24,29,0) 25%,rgba(22,24,29,0) 40%,rgba(22,24,29,.85) 70svh,var(--ink) 78svh)}
+  .hero .wrap{grid-template-columns:1fr;gap:0;padding-block:46svh 48px}
+  .chips{display:none}
+}
+@media (max-width:520px){.hero .ctas .btn{flex:1 1 100%}.hero h1{font-size:46px}}
+</style>
+
+<header class="hero">
+  <div class="hbg" aria-hidden="true">
+    <img class="fill" src="img/hero-fill.jpg" alt="">
+    <img class="main" src="img/hero.jpg" alt="">
+    <img class="mob" src="img/hero.jpg" alt="">
+  </div>
+  <div class="wrap">
+    <div>
+      <h1>Rewire You <span>28-day challenge</span></h1>
+      <p class="lede">Start the year rewiring your mind, your actions and your identity. Your training, nutrition and community, all in the MAI Body app.</p>
+      <div class="ctas">
+        <a class="btn btn-teal" href="#join">Join Rewire You</a>
+        <a class="btn btn-soft" href="#features">See the app</a>
+      </div>
+      <p class="note">Begins Monday 11 January. 28 days, 12 workouts, all of us starting together.</p>
+    </div>
+    <div class="chips" aria-hidden="true">
+      <div class="chip c1"><span class="ic">D1</span><div>Monday 11 January<small>Everyone starts together</small></div></div>
+      <div class="chip c2"><span class="ic">28</span><div>Sunday 7 February<small>Finish line</small></div></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.strip{background:var(--teal);color:#fff;overflow:hidden;white-space:nowrap}
+.strip .t{display:inline-flex;animation:tick 34s linear infinite;padding-block:18px}
+.strip span{font:800 clamp(20px,2.4vw,28px)/1 var(--font);letter-spacing:-.02em;padding:0 26px;display:inline-flex;align-items:center;gap:26px}
+.strip span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--rose)}
+@keyframes tick{to{transform:translateX(-50%)}}
+</style>
+
+<div class="strip" aria-hidden="true"><div class="t">
+  <span>Begins Monday 11 January</span><span>28 days together</span><span>Mind. Action. Identity.</span><span>Early bird until 3 January</span>
+  <span>Begins Monday 11 January</span><span>28 days together</span><span>Mind. Action. Identity.</span><span>Early bird until 3 January</span>
+</div></div>
+
+<style>
+.features{padding-block:96px}
+.features .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.features h2{font:800 clamp(34px,4.4vw,54px)/1 var(--font);letter-spacing:-.045em}
+.features h2 span{color:var(--teal)}
+.features .sub{color:var(--muted);font-size:17px;margin:14px 0 0;max-width:44ch}
+.feats{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:10px}
+.feats li{position:relative;border-radius:20px;overflow:hidden;transition:background .25s,box-shadow .25s}
+.feats li.on{background:var(--card);box-shadow:0 16px 40px -24px rgba(22,24,29,.35)}
+.feats button{display:flex;align-items:center;gap:14px;width:100%;min-height:64px;padding:12px 18px;background:none;border:0;cursor:pointer;text-align:left;font:700 17px/1.2 var(--font);color:var(--ink);letter-spacing:-.01em}
+.feats .ic{width:40px;height:40px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--teal-l);color:var(--teal-d)}
+.feats li.on .ic{background:var(--teal);color:#fff}
+.feats .ic svg{width:20px;height:20px}
+.feats .pl{margin-left:auto;font-size:22px;font-weight:400;color:var(--muted);transition:transform .25s}
+.feats li.on .pl{transform:rotate(45deg)}
+.feats p{margin:0;padding:0 18px 0 72px;color:var(--muted);font-size:15.5px;max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease}
+.feats li.on p{max-height:120px;padding-bottom:18px}
+.feats .pbar{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--teal)}
+.feats li.on .pbar{animation:fill 6s linear forwards}
+.feats.paused li.on .pbar{animation:none;width:0}
+@keyframes fill{to{width:100%}}
+.fstage{position:relative;display:flex;justify-content:center;align-items:center;padding-block:30px}
+.fstage::before{content:"";position:absolute;width:min(460px,92%);aspect-ratio:1;border-radius:50%;background:linear-gradient(160deg,var(--sky),var(--lav) 55%,var(--rose))}
+.fstage .iphone{--w:min(310px,70vw);position:relative}
+.fdesc{display:none}
+@media (max-width:900px){
+  .features{padding-block:64px}
+  .features .wrap{grid-template-columns:1fr;gap:20px}
+  .fstage{order:2;padding-block:10px}
+  .fstage .iphone{--w:min(250px,64vw)}
+  .feats{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin:22px -20px 0;padding:4px 20px 8px;scrollbar-width:none}
+  .feats::-webkit-scrollbar{display:none}
+  .feats li{flex:none;scroll-snap-align:start;background:var(--card);border-radius:14px}
+  .feats li.on{background:var(--ink);box-shadow:none}
+  .feats li.on button{color:#fff}
+  .feats button{min-height:48px;padding:6px 14px 6px 6px;font-size:15px;gap:10px;white-space:nowrap}
+  .feats .ic{width:36px;height:36px;border-radius:10px}
+  .feats .pl,.feats p{display:none}
+  .fdesc{display:block;order:3;text-align:center;color:var(--muted);font-size:16px;max-width:36ch;margin:6px auto 0;min-height:3.2em}
+}
+</style>
+
+<section class="features" id="features">
+  <div class="wrap">
+    <div class="fcol">
+      <h2>Everything for the 28 days, <span>in one app.</span></h2>
+      <p class="sub">Tap through to see what's waiting for you on day one.</p>
+      <ul class="feats" id="feats">
+        <li class="on"><button type="button" aria-expanded="true"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>Your 4-week plan<span class="pl" aria-hidden="true">+</span></button><p>Twelve workouts over four weeks: push, pull and legs with rest days built in. Workouts run in order, so a busy day never breaks the plan.</p><span class="pbar" aria-hidden="true"></span></li>
+        <li><button type="button" aria-expanded="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg></span>Your workouts<span class="pl" aria-hidden="true">+</span></button><p>This week's sessions ready to go, plus your workout history so you can watch your streak build.</p><span class="pbar" aria-hidden="true"></span></li>
+        <li><button type="button" aria-expanded="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 3.5 5 6.4 5 9.5a5 5 0 0 1-10 0C7 9.4 9 6.5 12 3z"/></svg></span>Calories and macros<span class="pl" aria-hidden="true">+</span></button><p>Your daily calories, protein, carbs and fats set for you, with a food log to see exactly what's left.</p><span class="pbar" aria-hidden="true"></span></li>
+        <li><button type="button" aria-expanded="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M9 7h6"/></svg></span>Recipes<span class="pl" aria-hidden="true">+</span></button><p>Breakfast, lunch, dinner and snacks with the macros worked out. Pick your servings and add it straight to your food log.</p><span class="pbar" aria-hidden="true"></span></li>
+        <li><button type="button" aria-expanded="false"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5c2.3 0 4 1.5 4.6 4"/></svg></span>Mai Spaces<span class="pl" aria-hidden="true">+</span></button><p>Share your wins, ask questions and get every announcement. Everyone starts on the same day.</p><span class="pbar" aria-hidden="true"></span></li>
+      </ul>
+    </div>
+    <div class="fstage">
+      <div class="iphone"><div class="btns"><span class="a"></span><span class="v1"></span><span class="v2"></span><span class="p"></span></div><div class="rim"><div class="bezel"><div class="screen" id="fscreen">
+        <img src="img/program.jpg" alt="Body Recomposition plan: 4 weeks, 12 workouts">
+        <img class="off" src="img/workouts.jpg" alt="Your Workouts screen">
+        <img class="off" src="img/nutrition.jpg" alt="Your Nutrition screen with calories and macros left">
+        <img class="off" src="img/recipes.jpg" alt="Recipes library">
+        <img class="off" src="img/spaces.jpg" alt="Mai Spaces community">
+      </div></div></div></div>
+    </div>
+    <p class="fdesc" id="fdesc" aria-live="polite"></p>
+  </div>
+</section>
+
+<style>
+.checkout{padding-block:24px 96px}
+.co{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);background:var(--card);border-radius:32px;overflow:hidden;box-shadow:0 40px 90px -50px rgba(22,24,29,.45)}
+.co .l{position:relative;background:var(--navy);color:#fff;padding:44px 40px 38px;overflow:hidden}
+.co .l::before,.co .l::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.co .l::before{width:520px;height:520px;right:-260px;top:-240px;border:2px solid rgba(255,255,255,.14);box-shadow:0 0 0 26px rgba(255,255,255,.03),0 0 0 52px rgba(255,255,255,.025)}
+.co .l::after{width:120px;height:120px;right:34px;top:30px;background:var(--pink);opacity:.9}
+.co .tag{position:relative;display:inline-flex;align-items:center;gap:8px;background:var(--rose);color:var(--navy);font:700 13px/1 var(--font);padding:8px 12px;border-radius:99px}
+.co h2{position:relative;font:800 clamp(30px,3.4vw,40px)/1 var(--font);letter-spacing:-.04em;margin-top:22px}
+.co .amt{position:relative;display:flex;align-items:flex-end;gap:14px;margin-top:22px}
+.co .amt b{font:800 clamp(72px,8vw,96px)/.85 var(--font);letter-spacing:-.06em}
+.co .amt b sup{font-size:.42em;vertical-align:top;position:relative;top:.1em;letter-spacing:0;margin-right:2px}
+.co .amt s{font:600 24px/1 var(--font);color:rgba(255,255,255,.5);margin-bottom:6px}
+.co .per{position:relative;color:rgba(255,255,255,.75);margin:14px 0 0;font-size:15px;max-width:36ch}
+.timer{position:relative;display:flex;gap:8px;margin-top:22px}
+.timer div{flex:1;max-width:84px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 6px 10px;text-align:center}
+.timer b{display:block;font:800 26px/1 var(--font);font-variant-numeric:tabular-nums}
+.timer small{display:block;margin-top:5px;font:600 11px/1 var(--font);opacity:.65}
+.timer-l{position:relative;margin-top:22px;font:600 13px/1 var(--font);color:rgba(255,255,255,.7)}
+.timer-l + .timer{margin-top:10px}
+.co .go{position:relative;width:100%;margin-top:28px;min-height:60px;font-size:17px;background:#fff;color:var(--navy)}
+.co .go:hover{background:var(--rose)}
+.co .fine{position:relative;text-align:center;margin-top:12px;font-size:13px;color:rgba(255,255,255,.6)}
+.co .r{padding:44px 40px 38px}
+.co .r h3{font:800 22px/1.1 var(--font)}
+.co ul{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:14px}
+.co li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;line-height:1.4}
+.co li::before{content:"";flex:none;width:22px;height:22px;border-radius:7px;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M6.5 11.5l3 3 6-6.5' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.co .when{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:26px}
+.co .when div{border-radius:16px;padding:14px 16px;font-size:13px;color:var(--navy)}
+.co .when b{display:block;font:800 17px/1.2 var(--font)}
+.co .when div:first-child{background:var(--rose)}
+.co .when div:last-child{background:var(--sky)}
+.secure{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-top:22px;font-size:14px;color:var(--muted)}
+.secure span{display:inline-flex;align-items:center;gap:7px}
+.secure svg{width:16px;height:16px}
+@media (max-width:860px){.checkout{padding-bottom:64px}.co{grid-template-columns:1fr;border-radius:26px}.co .l,.co .r{padding:30px 22px 26px}.co .l::after{width:80px;height:80px;right:20px;top:20px}}
+</style>
+
+<section class="checkout" id="join">
+  <div class="wrap">
+    <div class="co">
+      <div class="l">
+        <span class="tag" id="pTag">Early bird</span>
+        <h2>Rewire You<br>28-day challenge</h2>
+        <div class="amt"><b><sup>$</sup><span id="pAmt">47</span></b><s id="pWas">$97</s></div>
+        <p class="per" id="pPer">One payment for the full challenge. Goes up to $97 on 4 January.</p>
+        <div class="timer-l" id="timerL">Early bird ends in</div>
+        <div class="timer" id="timer">
+          <div><b data-d>--</b><small>days</small></div><div><b data-h>--</b><small>hrs</small></div><div><b data-m>--</b><small>mins</small></div>
+        </div>
+        <a class="btn go" id="pGo" href="#join"><span id="pGoText">Join Rewire You</span> <span aria-hidden="true">&rarr;</span></a>
+        <div class="fine" id="pFine">Secure checkout</div>
+      </div>
+      <div class="r">
+        <h3>What you get</h3>
+        <ul>
+          <li>The Rewire You 28-day challenge, starting Monday 11 January</li>
+          <li>A 4-week training plan with 12 workouts</li>
+          <li>Daily calorie and macro targets, set for you</li>
+          <li>Food log and a recipe library with the macros worked out</li>
+          <li>Mai Spaces: wins, questions and announcements</li>
+        </ul>
+        <div class="when">
+          <div><b>3 January</b>Early bird ends</div>
+          <div><b>11 January</b>Challenge begins</div>
+        </div>
+      </div>
+    </div>
+    <div class="secure">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Secure checkout</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>All in the MAI Body app</span>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--card);border-top:1px solid var(--line);padding-block:26px calc(26px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-size:13.5px;color:var(--muted)}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;align-items:center;justify-content:space-between;gap:14px;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--line);
+  padding-block:10px calc(10px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));transform:translateY(110%);transition:transform .3s}
+.mbar.on{transform:none}
+.mbar b{display:block;font:800 15px/1.2 var(--font)}
+.mbar small{font-size:13px;color:var(--muted)}
+.mbar .btn{min-height:46px;padding:0 20px;font-size:15px;border-radius:12px}
+@media (max-width:860px){.mbar{display:flex}footer{padding-bottom:calc(90px + env(safe-area-inset-bottom,0px))}}
+</style>
+
+<footer>
+  <div class="wrap">
+    <a class="mark" href="/"><span class="badge">MB</span><span class="wordmark">MAI BODY</span></a>
+    <span>Mind. Action. Identity.</span>
+    <span>&copy; 2026 MAI Body</span>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar"><div><b>Rewire You</b><small id="mbarP">Early bird $47 · starts 11 Jan</small></div><a class="btn btn-teal" href="#join">Join now</a></div>
+
+<script>
+{
+  /* ===== EDIT CHECKOUT LINKS AND PRICES HERE =====
+     Paste the app's plan checkout links (one for the early bird price, one for the full price). */
+  const CHECKOUT = {
+    early: "",   // e.g. https://plans.<domain>/p/rewire-you-early-bird/one-time
+    full: ""     // e.g. https://plans.<domain>/p/rewire-you/one-time
+  };
+  const PRICE = { early: 47, full: 97 };
+  // UK time (GMT in December and January)
+  const SALES_OPEN = Date.parse("2026-12-26T00:00:00Z");
+  const EARLY_END = Date.parse("2027-01-04T00:00:00Z");
+  const START = Date.parse("2027-01-11T00:00:00Z");
+
+  const $ = id => document.getElementById(id);
+  const pad = n => String(n).padStart(2, "0");
+  const split = ms => { const s = Math.max(0, Math.floor(ms / 1000)); return { d: Math.floor(s / 86400), h: Math.floor(s % 86400 / 3600), m: Math.floor(s % 3600 / 60) }; };
+
+  function render() {
+    const now = Date.now(), early = now < EARLY_END, open = now >= SALES_OPEN;
+    const link = early ? CHECKOUT.early : CHECKOUT.full;
+    $("pAmt").textContent = early ? PRICE.early : PRICE.full;
+    $("pWas").hidden = !early;
+    $("pTag").textContent = early ? "Early bird" : "Starts 11 January";
+    $("pPer").textContent = early ? `One payment for the full challenge. Goes up to $${PRICE.full} on 4 January.` : "One payment for the full 28-day challenge.";
+    $("mbarP").textContent = (early ? `Early bird $${PRICE.early}` : `$${PRICE.full}`) + " · starts 11 Jan";
+    const go = $("pGo");
+    if (!open) { go.href = "/rewire-you/"; $("pGoText").textContent = "Join the early bird list"; $("pFine").textContent = "Doors open 26 December. Join the list and we'll send you the link first."; }
+    else if (link) { go.href = link; $("pGoText").textContent = "Join Rewire You"; $("pFine").textContent = "Secure checkout. Your app login arrives by email."; }
+    else { go.href = "#join"; $("pGoText").textContent = "Join Rewire You"; $("pFine").textContent = "Checkout link coming soon."; }
+    // Timer counts down to the early bird end, then to the start date
+    const t = split((early ? EARLY_END : START) - now);
+    $("timerL").textContent = early ? "Early bird ends in" : "Challenge starts in";
+    document.querySelector("[data-d]").textContent = t.d;
+    document.querySelector("[data-h]").textContent = pad(t.h);
+    document.querySelector("[data-m]").textContent = pad(t.m);
+  }
+  render();
+  setInterval(render, 30000);
+
+  // Feature switcher: tapping a feature changes the phone screen. Auto-advances until someone taps.
+  const list = $("feats"), items = [...list.children], shots = [...$("fscreen").children], desc = $("fdesc");
+  let cur = 0, timer = null;
+  function show(i) {
+    cur = i;
+    items.forEach((li, k) => { li.classList.toggle("on", k === i); li.querySelector("button").setAttribute("aria-expanded", k === i); });
+    shots.forEach((im, k) => im.classList.toggle("off", k !== i));
+    desc.textContent = items[i].querySelector("p").textContent;
+    const bar = items[i].querySelector(".pbar"); bar.style.animation = "none"; void bar.offsetWidth; bar.style.animation = "";
+  }
+  function auto() { clearInterval(timer); timer = setInterval(() => show((cur + 1) % items.length), 6000); }
+  items.forEach((li, i) => li.querySelector("button").addEventListener("click", () => {
+    show(i); list.classList.add("paused"); clearInterval(timer);
+    if (matchMedia("(max-width:900px)").matches) li.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+  }));
+  show(0);
+  if (!matchMedia("(prefers-reduced-motion:reduce)").matches) {
+    const fio = new IntersectionObserver(([e]) => { if (list.classList.contains("paused")) return; e.isIntersecting ? auto() : clearInterval(timer); }, { threshold: .3 });
+    fio.observe(list);
+  }
+
+  // Mobile join bar: after the hero, hidden at the checkout
+  const bar = $("mbar"); let pastHero = false, atJoin = false;
+  const set = () => bar.classList.toggle("on", pastHero && !atJoin);
+  const hio = new IntersectionObserver(([e]) => { pastHero = !e.isIntersecting; set(); });
+  hio.observe(document.querySelector(".hero"));
+  const jio = new IntersectionObserver(([e]) => { atJoin = e.isIntersecting; set(); }, { threshold: .15 });
+  jio.observe($("join"));
+}
+</script>
+</body>
+</html>

@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
-/* MAI Body app branding: soft grey ground, white cards, app teal, navy and pink from Mai Spaces, macro pastels */
-:root{--bg:#F5F6F7;--card:#fff;--ink:#16181D;--muted:#6B7079;--line:#E6E8EB;--teal:#4C93A9;--teal-d:#3A7C91;--teal-l:#E3EFF3;--navy:#243C62;--pink:#B55A7E;--sky:#D1DEE4;--lav:#DDD9EA;--rose:#F7C4E3;
+/* MAI Body brand colours: navy #0E1A2C, track blue #1A6E99, cream #F3EDE4, pink #F7A8C4 */
+:root{--bg:#F3EDE4;--card:#fff;--ink:#0E1A2C;--muted:#5A6473;--line:#E2DACD;--teal:#1A6E99;--teal-d:#145A7E;--teal-l:#DDEAF1;--navy:#0E1A2C;--pink:#F7A8C4;--sky:#D3E4EE;--lav:#F6E6E0;--rose:#F7A8C4;
   --font:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -21,10 +21,10 @@ img{max-width:100%;display:block}
 h1,h2,h3{margin:0;text-wrap:balance;letter-spacing:-.035em}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border:0;border-radius:16px;cursor:pointer;text-decoration:none;font:600 16px/1 var(--font);transition:background .2s,transform .2s,box-shadow .2s}
 .btn:active{transform:scale(.98)}
-.btn-teal{background:var(--teal);color:#fff;box-shadow:0 10px 24px -10px rgba(76,147,169,.8)}
+.btn-teal{background:var(--teal);color:#fff;box-shadow:0 10px 24px -10px rgba(26,110,153,.55)}
 .btn-teal:hover{background:var(--teal-d)}
 .btn-soft{background:var(--teal-l);color:var(--teal-d)}
-.btn-soft:hover{background:#d4e7ee}
+.btn-soft:hover{background:#CFE2EC}
 a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font:600 13px/1 var(--font);color:var(--teal-d);background:var(--teal-l);padding:8px 12px;border-radius:99px}
 .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--teal)}
@@ -33,7 +33,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offse
 .iphone{--w:300px;position:relative;width:var(--w);font-size:calc(var(--w) / 300);aspect-ratio:300/634;flex:none}
 .iphone .rim{position:absolute;inset:0;border-radius:52em;padding:2.4em;
   background:linear-gradient(135deg,#e9e7e3 0%,#9d9a95 14%,#5d5b58 30%,#c7c4be 48%,#6c6a66 66%,#b9b6b0 84%,#ecebe7 100%);
-  box-shadow:0 0 0 .6em #1d1d1f inset,0 60em 80em -40em rgba(22,24,29,.45),0 20em 40em -14em rgba(22,24,29,.35)}
+  box-shadow:0 0 0 .6em #1d1d1f inset,0 60em 80em -40em rgba(14,26,44,.45),0 20em 40em -14em rgba(14,26,44,.35)}
 .iphone .bezel{position:relative;width:100%;height:100%;border-radius:49.6em;background:#050505;padding:9.5em;box-shadow:0 0 0 1em #1b1b1d inset}
 .iphone .screen{position:relative;width:100%;height:100%;border-radius:40em;overflow:hidden;background:#f7f7f7;isolation:isolate}
 .iphone .screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:opacity .45s ease,transform .6s ease}
@@ -53,7 +53,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offse
 <style>
 .topbar{background:var(--navy);color:#fff;text-align:center;padding-block:calc(env(safe-area-inset-top,0px) + 10px) 10px;font:600 13.5px/1.3 var(--font);padding-left:16px;padding-right:16px}
 .topbar b{color:var(--rose)}
-nav{position:sticky;top:0;z-index:20;background:rgba(245,246,247,.85);backdrop-filter:saturate(1.4) blur(16px);-webkit-backdrop-filter:saturate(1.4) blur(16px);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:20;background:rgba(243,237,228,.88);backdrop-filter:saturate(1.4) blur(16px);-webkit-backdrop-filter:saturate(1.4) blur(16px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
 .mark{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
 .badge{display:grid;place-items:center;width:38px;height:28px;border:2px solid currentColor;border-radius:50%;font:italic 800 13px/1 var(--font);letter-spacing:-.04em}
@@ -75,28 +75,28 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px;border-radius:12px}
 .hbg .fill{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hbg .main{position:absolute;top:0;right:0;height:100%;width:auto;max-width:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%);mask-image:linear-gradient(90deg,transparent,#000 22%)}
 .hbg .mob{display:none}
-.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,24,29,.62) 0%,rgba(22,24,29,.35) 38%,rgba(22,24,29,0) 62%)}
+.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,26,44,.62) 0%,rgba(14,26,44,.35) 38%,rgba(14,26,44,0) 62%)}
 .hero .wrap{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:64px 72px}
 .hero h1{font:800 clamp(52px,7.2vw,96px)/.92 var(--font);letter-spacing:-.05em;margin:0;text-shadow:0 2px 30px rgba(0,0,0,.15)}
-.hero h1 span{display:block;color:#BFE3EE}
+.hero h1 span{display:block;color:#F7A8C4}
 .hero .lede{font-size:clamp(17px,1.5vw,19px);color:rgba(255,255,255,.88);max-width:40ch;margin:24px 0 0}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .hero .ctas .btn{min-width:200px}
 .hero .btn-soft{background:rgba(255,255,255,.92);color:var(--teal-d)}
 .hero .note{margin:22px 0 0;font-size:15px;color:rgba(255,255,255,.8)}
 .chips{position:relative;align-self:stretch}
-.chip{position:absolute;z-index:3;display:flex;align-items:center;gap:12px;background:#fff;color:var(--ink);border-radius:18px;padding:12px 16px 12px 12px;box-shadow:0 20px 40px -20px rgba(22,24,29,.45);font:700 14px/1.2 var(--font);animation:float 6s ease-in-out infinite}
+.chip{position:absolute;z-index:3;display:flex;align-items:center;gap:12px;background:#fff;color:var(--ink);border-radius:18px;padding:12px 16px 12px 12px;box-shadow:0 20px 40px -20px rgba(14,26,44,.45);font:700 14px/1.2 var(--font);animation:float 6s ease-in-out infinite}
 .chip small{display:block;font-weight:500;font-size:12.5px;color:var(--muted);margin-top:2px}
 .chip .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--teal);color:#fff;font:800 14px/1 var(--font)}
 .chip.c1{left:10%;top:20%}
 .chip.c2{right:0;bottom:12%;animation-delay:-3s}
-.chip.c2 .ic{background:var(--pink)}
+.chip.c2 .ic{background:var(--pink);color:var(--navy)}
 @keyframes float{50%{transform:translateY(-8px)}}
 @media (max-width:900px){
   .hero{min-height:0;display:block;background:var(--ink)}
   .hbg .fill,.hbg .main{display:none}
   .hbg .mob{display:block;position:absolute;inset:0 0 auto;width:100%;height:78svh;object-fit:cover;object-position:50% 15%}
-  .hbg::after{background:linear-gradient(180deg,rgba(22,24,29,.15) 0,rgba(22,24,29,0) 25%,rgba(22,24,29,0) 40%,rgba(22,24,29,.85) 70svh,var(--ink) 78svh)}
+  .hbg::after{background:linear-gradient(180deg,rgba(14,26,44,.15) 0,rgba(14,26,44,0) 25%,rgba(14,26,44,0) 40%,rgba(14,26,44,.85) 70svh,var(--ink) 78svh)}
   .hero .wrap{grid-template-columns:1fr;gap:0;padding-block:46svh 48px}
   .chips{display:none}
 }
@@ -147,7 +147,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px;border-radius:12px}
 .features .sub{color:var(--muted);font-size:17px;margin:14px 0 0;max-width:44ch}
 .feats{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:10px}
 .feats li{position:relative;border-radius:20px;overflow:hidden;transition:background .25s,box-shadow .25s}
-.feats li.on{background:var(--card);box-shadow:0 16px 40px -24px rgba(22,24,29,.35)}
+.feats li.on{background:var(--card);box-shadow:0 16px 40px -24px rgba(14,26,44,.35)}
 .feats button{display:flex;align-items:center;gap:14px;width:100%;min-height:64px;padding:12px 18px;background:none;border:0;cursor:pointer;text-align:left;font:700 17px/1.2 var(--font);color:var(--ink);letter-spacing:-.01em}
 .feats .ic{width:40px;height:40px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--teal-l);color:var(--teal-d)}
 .feats li.on .ic{background:var(--teal);color:#fff}
@@ -209,7 +209,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px;border-radius:12px}
 
 <style>
 .checkout{padding-block:24px 96px}
-.co{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);background:var(--card);border-radius:32px;overflow:hidden;box-shadow:0 40px 90px -50px rgba(22,24,29,.45)}
+.co{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);background:var(--card);border-radius:32px;overflow:hidden;box-shadow:0 40px 90px -50px rgba(14,26,44,.45)}
 .co .l{position:relative;background:var(--navy);color:#fff;padding:44px 40px 38px;overflow:hidden}
 .co .l::before,.co .l::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
 .co .l::before{width:520px;height:520px;right:-260px;top:-240px;border:2px solid rgba(255,255,255,.14);box-shadow:0 0 0 26px rgba(255,255,255,.03),0 0 0 52px rgba(255,255,255,.025)}

@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
 <style>
 /* MAI Body brand, single committed look: photo stage, cream form card, ink, aqua accent */
-:root{--cream:#F3EEE6;--ink:#1A1916;--soft:#5B574F;--line:#CFC6B6;--aqua:#00EBC7;--err:#B3261E;--white:#fff;
+:root{--cream:#F3EDE4;--ink:#0E1A2C;--soft:#5A6473;--line:#D8D0C3;--aqua:#F7A8C4;--err:#B3261E;--white:#fff;
   --sans:"Inter Tight","Helvetica Neue",Arial,sans-serif;--serif:"Instrument Serif","Times New Roman",Georgia,serif;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -29,7 +29,7 @@ img{max-width:100%}
 .bg{position:absolute;inset:0;z-index:0}
 .bg img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
 .bg img.m{display:none}
-.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,25,22,.45),rgba(26,25,22,0) 60%)}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,26,44,.45),rgba(14,26,44,0) 60%)}
 .fg{position:absolute;z-index:1;top:0;right:0;height:100%;width:auto;max-width:none;
   -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%);mask-image:linear-gradient(90deg,transparent 0,#000 18%)}
 .top,.content{position:relative;z-index:2}
@@ -78,7 +78,7 @@ input:focus{outline:none;border-bottom-color:var(--ink)}
   .bg{background:var(--ink)}
   .bg img.fill{display:none}
   .bg img.m{display:block;height:100vh;height:100svh}
-  .bg::after{background:linear-gradient(180deg,rgba(26,25,22,.25) 0,rgba(26,25,22,0) 18%,rgba(26,25,22,0) 40%,rgba(26,25,22,.8) 75vh,var(--ink) 100svh)}
+  .bg::after{background:linear-gradient(180deg,rgba(14,26,44,.25) 0,rgba(14,26,44,0) 18%,rgba(14,26,44,0) 40%,rgba(14,26,44,.8) 75vh,var(--ink) 100svh)}
   .content{justify-content:flex-end;max-width:520px;padding-block:44svh 28px;gap:18px}
   #thank-you .content{padding-block:58svh 8px}
   #join .bg img.m{object-position:50% 12%}
